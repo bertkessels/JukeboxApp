@@ -11,3 +11,4 @@ We do not collect information about you in any ways.
 Any information which is entered in the Jukebox App will remain on your local device.
 Data is stored in files and in a local database on your device. 
 The data is kept in your application sandbox directory.
+Removing the App will result in removing the local files and database too. 
